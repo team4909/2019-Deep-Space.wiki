@@ -8,7 +8,7 @@ Although there will likely be little, if any, autonomous code run during the ini
 
 In order to accomplish that 3-week goal, the team will need to have early knowledge of basic capabilities, ready to pull from your "bag of tricks" as soon as the basic design is nearing completion. Regardless of what the robot design is, the following are areas that I highly recommend the software team become highly proficient with during week 1, while design work is in progress. Use one of the other existing robots, and write code that actually works, in the following areas:
 
-- [ ] Be sure you know/understand the basic operation of `TimedRobot` and `IterativeRobot` methods, when they get called
+- [ ] Be sure you know/understand the basic operation of `TimedRobot` and `IterativeRobot` methods, when they get called, and what you are expected to do, in code, in each method
 - [ ] How to create and invoke a `Command` from software
 - [ ] How to use that `Command` by invoking it from the new Smart Dashboard (which has some different name)
 - [ ] How to chain `Command`s together, to run the next `Command` automatically when the predecessor `Command` completes
